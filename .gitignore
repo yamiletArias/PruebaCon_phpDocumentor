@@ -1,4 +1,4 @@
-/docs/
-/.phpdoc/
+docs
+.phpdoc
 
 phpDocumentor.phar
